@@ -1,0 +1,27 @@
+{
+  "name": "カイランジョウキョウ｜回覧・押印・決裁の状態",
+  "short_name": "カイランジョウキョウ",
+  "description": "起案や回覧の書類が「いまだれの所にあるか」「何日止まっているか」を一覧で見られます。よく使う回り方（学年主任→教頭→校長など）を登録しておけば、書類の名前を入れるだけ。まわった日を1タップで記録し、差しもどしの理由も残せます。確認のお願い文",
+  "id": "/kairan-joukyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9a3412",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
